@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #06121f; height: 100%; overflow: hidden; }
+body { font-family: "Segoe UI", Verdana, sans-serif; }
+#stage { width: 100vw; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #06121f; }
+#game { width: min(100vw, 177.78vh); height: auto; max-height: calc(100vh - 28px); display: block; background: #0a2e16; box-shadow: 0 0 40px #000; }
+#help { color: #9fd8ff; font-size: 12px; line-height: 26px; text-align: center; letter-spacing: .3px; }
